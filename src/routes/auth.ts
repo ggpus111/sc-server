@@ -2,7 +2,7 @@ import { Router } from 'express';
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
 import { z } from 'zod';
-import { query, queryOne } from '../db';
+import { query, queryOne, execute } from '../db';
 import { authMiddleware } from '../middleware/auth';
 
 const router = Router();
